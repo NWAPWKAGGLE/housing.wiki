@@ -15,3 +15,6 @@ Currently using 5/79 features:
 * Year Sold
 * Month Sold
 
+## Layers
+Currently just 5, 10, 1 neurons
+
