@@ -1,1 +1,1 @@
-Welcome to the housing wiki!
+Homepage of Kaggle Housing Project
