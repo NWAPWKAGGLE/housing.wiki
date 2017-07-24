@@ -1,0 +1,1 @@
+The goal of this project is to use machine learning concepts to create a regression model to predict housing prices.
