@@ -3,6 +3,7 @@ Homepage of Kaggle Housing Project
 # Dependencies
 * Python 3.5.x
 * Tensorflow 1.2
+* numpy 1.x
 
 # Model
 A Feedforward Backpropagation Neural Network to predict housing prices.
